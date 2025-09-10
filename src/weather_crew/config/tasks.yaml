@@ -1,0 +1,6 @@
+weather_task:
+  description: >
+    只說明取得城市的數據，不多做其他的描述
+  expected_output: >
+
+  agent: weather_forecaster
